@@ -1,5 +1,5 @@
 <h1>Deep code dive 🤿</h1>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dd8af620-a896-418f-b263-9b67e8958a7f/Screenshot_2023-03-09_at_05.17.35.png" alt="Screenshot 2023-03-09 at 05.17.35.png"></p>
+![](https://file.notion.so/f/s/dd8af620-a896-418f-b263-9b67e8958a7f/Screenshot_2023-03-09_at_05.17.35.png?id=1d3cbf60-8849-42c3-9345-4841b3c5ab2d&table=block&spaceId=f40270c7-fe4d-46b3-a3f4-437fe94d2055&expirationTimestamp=1684332002730&signature=9U5CeRGZFEaNkiSCeo23N_n8EVmjL6FbwVonJjrDats&downloadName=Screenshot+2023-03-09+at+05.17.35.png)
 <p>Na je geblessed te hebben met deze absoluut waardevolle achievement leek het mij handig om wat aandacht te besteden aan de code die ik de afgelopen weken heb beschreven.</p>
 <h3>Mappenstructuur</h3>
 <p>Laten we eerst bij het “simpele” gedeelte beginnen, de mappenstructuur</p>
